@@ -3,124 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechSewa - Custom Technology Solutions for India</title>
+    <title>YourStartup - Custom Technology Solutions</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">TechSewa</a>
+
+    <!-- ======== HEADER & NAVIGATION ======== -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">YourStartup.</a>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="portfolio.html">Our Work</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="process.html">Our Process</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="menu-icon" id="menu-icon"><i class="fas fa-bars"></i></div>
-        </div>
-    </nav>
+            <a href="#contact" class="btn btn-primary nav-btn">Get a Free Consultation</a>
+        </nav>
+    </header>
 
     <main>
-        <section class="hero">
-            <h1>Empowering India's Organizations with Custom Technology Solutions.</h1>
-            <p>We build stunning websites, powerful mobile apps, and custom software to help your business thrive in the digital age.</p>
-            <div class="cta-buttons">
-                <a href="contact.html" class="btn btn-primary">Get a Free Consultation</a>
-                <a href="portfolio.html" class="btn btn-secondary">View Our Work</a>
+        <!-- ======== HERO SECTION ======== -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-headline anim-fade-in-up">
+                        Empowering India's Organizations with Custom Technology Solutions.
+                    </h1>
+                    <p class="hero-subheadline anim-fade-in-up" style="animation-delay: 0.2s;">
+                        We build stunning websites, powerful mobile apps, and custom software to help your business thrive in the digital age.
+                    </p>
+                    <div class="hero-cta-buttons anim-fade-in-up" style="animation-delay: 0.4s;">
+                        <a href="#contact" class="btn btn-primary">Get a Free Consultation</a>
+                        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+                    </div>
+                    <div class="hero-usp anim-fade-in-up" style="animation-delay: 0.6s;">
+                        <span><i class="fas fa-check-circle"></i> Affordable Excellence</span>
+                        <span><i class="fas fa-check-circle"></i> Modern Technology</span>
+                        <span><i class="fas fa-check-circle"></i> Local Understanding</span>
+                    </div>
+                </div>
+                <!-- Optional: Add a graphic or image on the right side -->
+                <!-- <div class="hero-image anim-fade-in-up" style="animation-delay: 0.3s;">
+                    <img src="images/hero-graphic.png" alt="Tech Solutions Graphic">
+                </div> -->
             </div>
         </section>
 
-        <section class="services-section">
+        <!-- ======== SERVICES SECTION ======== -->
+        <section id="services" class="services-section section-padding">
             <div class="container">
-                <div class="section-title">
-                    <h2>Our Core Services</h2>
+                <div class="section-header">
+                    <h2 class="scroll-animate" data-animation="fade-in-up">Our Core Services</h2>
+                    <p class="scroll-animate" data-animation="fade-in-up" data-delay="0.2">High-quality solutions tailored for your business needs.</p>
                 </div>
                 <div class="services-grid">
-                    <div class="service-item">
-                        <i class="fas fa-desktop"></i>
+                    <div class="service-card scroll-animate" data-animation="fade-in-up" data-delay="0.1">
+                        <div class="card-icon"><i class="fas fa-desktop"></i></div>
                         <h3>Website Development</h3>
-                        <p>We design responsive, fast, and secure websites that create a powerful first impression for your brand.</p>
-                        <a href="services.html#web">Learn More &rarr;</a>
+                        <p>We design and develop responsive, fast, and secure websites that create a powerful first impression for your brand.</p>
+                        <a href="#">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
-                    <div class="service-item">
-                        <i class="fas fa-mobile-alt"></i>
+                    <div class="service-card scroll-animate" data-animation="fade-in-up" data-delay="0.3">
+                        <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
                         <h3>Mobile App Development</h3>
-                        <p>Engage your customers on the go with custom-built, user-friendly mobile applications for Android and iOS.</p>
-                        <a href="services.html#mobile">Learn More &rarr;</a>
+                        <p>Engage your customers on the go with custom-built, user-friendly mobile applications for both Android and iOS.</p>
+                        <a href="#">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
-                    <div class="service-item">
-                        <i class="fas fa-cogs"></i>
-                        <h3>Custom Software</h3>
-                        <p>Streamline your operations with software built for your needs, from school management to inventory automation.</p>
-                        <a href="services.html#software">Learn More &rarr;</a>
+                    <div class="service-card scroll-animate" data-animation="fade-in-up" data-delay="0.5">
+                        <div class="card-icon"><i class="fas fa-cogs"></i></div>
+                        <h3>Custom Software Solutions</h3>
+                        <p>Streamline your operations with software built specifically for your needs, from school management to inventory automation.</p>
+                        <a href="#">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ======== WHY CHOOSE US SECTION ======== -->
+        <section id="why-us" class="why-us-section section-padding">
+            <div class="container why-us-container">
+                <div class="why-us-image scroll-animate" data-animation="fade-in-up">
+                    <img src="images/img1.jpg" alt="A dedicated team collaborating">
+                </div>
+                <div class="why-us-content">
+                    <div class="section-header" style="text-align: left;">
+                        <h2 class="scroll-animate" data-animation="fade-in-up">Your Dedicated Digital Partner</h2>
+                        <p class="scroll-animate" data-animation="fade-in-up" data-delay="0.2">We don't just build; we become your long-term tech partner.</p>
+                    </div>
+                    <div class="why-us-grid">
+                        <div class="why-us-item scroll-animate" data-animation="fade-in-up" data-delay="0.3">
+                            <div class="item-icon"><i class="fas fa-dollar-sign"></i></div>
+                            <div>
+                                <h4>Affordable Excellence</h4>
+                                <p>Get access to enterprise-level technology without the enterprise-level price tag.</p>
+                            </div>
+                        </div>
+                        <div class="why-us-item scroll-animate" data-animation="fade-in-up" data-delay="0.4">
+                            <div class="item-icon"><i class="fas fa-code"></i></div>
+                             <div>
+                                <h4>Latest Technology</h4>
+                                <p>We leverage robust technologies to build scalable and future-proof solutions.</p>
+                            </div>
+                        </div>
+                         <div class="why-us-item scroll-animate" data-animation="fade-in-up" data-delay="0.5">
+                            <div class="item-icon"><i class="fas fa-users"></i></div>
+                             <div>
+                                <h4>Customer-Centric</h4>
+                                <p>Your vision is our blueprint. We collaborate closely with you at every stage.</p>
+                            </div>
+                        </div>
+                         <div class="why-us-item scroll-animate" data-animation="fade-in-up" data-delay="0.6">
+                            <div class="item-icon"><i class="fas fa-headset"></i></div>
+                             <div>
+                                <h4>End-to-End Support</h4>
+                                <p>From idea to deployment and maintenance, we are with you every step of the way.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="why-choose-us">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Your Dedicated Digital Partner</h2>
-                </div>
-                <div class="why-grid">
-                    <div class="why-item"><h3>Affordable Excellence</h3><p>Get access to enterprise-level technology without the enterprise-level price tag.</p></div>
-                    <div class="why-item"><h3>Latest Technology Stack</h3><p>We leverage modern, robust technologies to build solutions that are scalable and future-proof.</p></div>
-                    <div class="why-item"><h3>Customer-Centric Approach</h3><p>Your vision is our blueprint. We collaborate closely with you at every stage of the project.</p></div>
-                    <div class="why-item"><h3>End-to-End Support</h3><p>From initial idea to deployment and maintenance, we are with you every step of the way.</p></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>See Our Work in Action</h2>
-                </div>
-                <div class="portfolio-grid">
-                    <a href="portfolio.html#project1" class="portfolio-item">
-                        <img src="images/img1.jpg" alt="Portfolio Image 1">
-                        <div class="portfolio-overlay"><h4>Website for ABC Public School</h4><p>Web Development</p></div>
-                    </a>
-                    <a href="portfolio.html#project2" class="portfolio-item">
-                        <img src="images/img2.jpg" alt="Portfolio Image 2">
-                        <div class="portfolio-overlay"><h4>Inventory App for Local Mart</h4><p>Custom Software</p></div>
-                    </a>
-                    <a href="portfolio.html" class="portfolio-item">
-                        <img src="images/img3.jpg" alt="Portfolio Image 3">
-                        <div class="portfolio-overlay"><h4>E-commerce Store for Artisans</h4><p>Website Development</p></div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="testimonials-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>What Our Clients Say</h2>
-                </div>
-                <div class="testimonial-quote">
-                    <p>"TechSewa transformed our online presence. Their team is professional, responsive, and truly understood our needs."</p>
-                    <strong>- Priya Sharma, Principal, Bright Future School</strong>
-                </div>
-            </div>
-        </section>
-
-        <section class="final-cta">
-            <div class="container">
-                <h2>Ready to Start Your Digital Journey?</h2>
-                <p>Let's discuss how we can help your organization grow. Our initial consultation is always free.</p>
-                <a href="contact.html" class="btn btn-primary">Schedule a Call</a>
-            </div>
-        </section>
     </main>
-
-    <footer>
-        <p>&copy; 2025 TechSewa. Serving India with Pride.</p>
+    
+    <!-- ======== ENHANCED FOOTER ======== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column footer-about">
+                    <h3 class="logo">YourStartup.</h3>
+                    <p>Providing high-quality, affordable technology solutions to help Indian businesses succeed in the digital world.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Our Work</a></li>
+                        <li><a href="#process">Process</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Get In Touch</h4>
+                    <ul>
+                        <li><a href="mailto:contact@yourstartup.com">contact@yourstartup.com</a></li>
+                        <li><a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a></li>
+                        <li>Based in [Your City], India</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 YourStartup. All Rights Reserved.</p>
+            </div>
+        </div>
     </footer>
+
+    <!-- JavaScript File -->
     <script src="js/main.js"></script>
 </body>
 </html>
